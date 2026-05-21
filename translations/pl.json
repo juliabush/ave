@@ -1,0 +1,337 @@
+{
+  "meta": {
+    "title": "AVE | Śniadania & sznyce",
+    "description": "AVE — śniadania, sznyce i kolacja. Kraszewskiego 17, Poznań."
+  },
+  "a11y": {
+    "skipLink": "Przejdź do treści",
+    "logoHome": "Strona główna AVE",
+    "navPrimary": "Menu główne",
+    "navMobileLabel": "Menu",
+    "highlights": "Wyróżnienia",
+    "visitSection": "Odwiedź nas",
+    "galleryRegion": "Galeria AVE",
+    "galleryPhotos": "Zdjęcia",
+    "foodGalleryScroller": "Przewijana galeria potraw",
+    "galleryDots": "Wskaźniki zdjęć",
+    "langSwitch": "Wybór języka"
+  },
+  "nav": {
+    "menu": "Menu",
+    "gallery": "Galeria",
+    "about": "O nas",
+    "testimonials": "Opinie",
+    "location": "Lokalizacja",
+    "contact": "Kontakt",
+    "reserve": "Rezerwacja"
+  },
+  "lang": {
+    "pl": "PL",
+    "en": "EN"
+  },
+  "hero": {
+    "headline": "śniadania, sznyce, spokojne poranki",
+    "eyebrow": "breakfast · schnitzel · evening",
+    "subtitle": "Restauracja",
+    "lead": "breakfast · schnitzel · evening",
+    "ctaMenu": "Zobacz menu",
+    "ctaReserve": "Rezerwacja",
+    "heroImageAlt": "AVE — restauracja na Kraszewskiego w Poznaniu"
+  },
+  "intro": {
+    "title": "Od śniadania do kolacji",
+    "lead": "Śniadania all day, sznyce z charakterem i wieczorne talerze — smacznie, uczciwie i z serca.",
+    "feature1": "Śniadania przez cały dzień",
+    "feature2": "Sznyce tradycyjne i nowoczesne",
+    "feature3": "Kolacja i lunch set",
+    "script": "Wpadnij na śniadanie!",
+    "photoAlt": "Talerz w AVE",
+    "locationTitle": "Kraszewskiego",
+    "mapCta": "Zobacz na mapie",
+    "sageTitle": "sznyce z charakterem",
+    "sageLead": "Wiener, kimchi, Cezar i wege — nasze sznyce to klasyka spotykająca nowoczesne smaki.",
+    "sageCta": "Poznaj nas"
+  },
+  "classics": {
+    "eyebrow": "Na talerzu",
+    "title": "Na talerzu",
+    "lead": "Od porannego talerza po wieczorny sznyce — smaki, do których chce się wracać.",
+    "cta": "Pełne menu",
+    "breakfastTitle": "Śniadania",
+    "breakfastDesc": "Jajka, tosty i talerze na spokojny start dnia.",
+    "breakfastAlt": "Śniadanie w AVE",
+    "cakeTitle": "Słodkie",
+    "cakeDesc": "Syrniki, naleśniki i desery na słodki finisz.",
+    "cakeAlt": "Deser w AVE",
+    "coffeeTitle": "Napoje",
+    "coffeeDesc": "Kawa, herbaty i coś mocniejszego do talerza.",
+    "coffeeAlt": "Napoje w AVE",
+    "specialtyTitle": "Sznyce",
+    "specialtyDesc": "Wiener, kimchi, Cezar i wege — nasza specjalność.",
+    "specialtyAlt": "Sznycel w AVE"
+  },
+  "highlight": {
+    "breakfastTitle": "Śniadanie",
+    "breakfastBody": "Tosty, jajka i talerze na spokojny start — serwujemy codziennie do 14:00.",
+    "brunchTitle": "Brunch",
+    "brunchBody": "Ciepłe dania i sezonowe smaki — idealnie, gdy chcesz zostać na dłużej.",
+    "coffeeTitle": "Kawa",
+    "coffeeBody": "Espresso, przelew i klasyki na mleku — palona i parzona z troską o balans."
+  },
+  "menu": {
+    "eyebrow": "Śniadania · sznyce · wieczorem",
+    "title": "Menu",
+    "lead": "Od porannego talerza po wieczorny sznyce — cały dzień w AVE.",
+    "catMorning": "Rano",
+    "catBreakfast": "Śniadania",
+    "catToasts": "Tosty",
+    "catSweet": "Słodkie",
+    "catEvening": "Wieczorem",
+    "catSchnitzels": "Sznyce",
+    "catMainDishes": "Dania główne",
+    "catSoups": "Zupy",
+    "catStarters": "Przystawki",
+    "serviceNote": "",
+    "food": {
+      "poached_comfort": {
+        "name": "Poached Comfort",
+        "price": "37 zł",
+        "desc": "Jaja poche, labneh, pieczone papryki, masło szałwiowe, granat, orzeszki pinii"
+      },
+      "morning_sunnies": {
+        "name": "AVE Morning Sunnies",
+        "price": "37 zł",
+        "desc": "Jaja sadzone, awokado, fasola maślana, grillowany halloumi"
+      },
+      "shakshuka_chorizo": {
+        "name": "Shakshuka z Chorizo",
+        "price": "37 zł",
+        "desc": "Bakłażan, cukinia, jaja poche, kolendra, chleb"
+      },
+      "soft_scramble": {
+        "name": "Soft Scramble",
+        "price": "38 zł",
+        "desc": "Kremowa jajecznica z frankfurterkami na brioszce"
+      },
+      "velvet_egg_bacon": {
+        "name": "Velvet Egg & Bacon",
+        "price": "39 zł",
+        "desc": "Jajecznica, karmelizowany boczek, majonez hoisin"
+      },
+      "shrimp_scramble": {
+        "name": "Jajecznica z Krewetkami",
+        "price": "43 zł",
+        "desc": "Jajecznica z krewetkami, awokado, tost"
+      },
+      "spicy_scramble_toast": {
+        "name": "Spicy Scramble Toast",
+        "price": "39 zł",
+        "desc": "Kiełbasa nduja, ricotta, miód cytrynowy"
+      },
+      "french_toast_fingers": {
+        "name": "French Toast Fingers",
+        "price": "35 zł",
+        "desc": "Brioszka, ser waniliowy, sos z czarnej porzeczki"
+      },
+      "soft_cheese_pancakes": {
+        "name": "Soft Cheese Pancakes",
+        "price": "36 zł",
+        "desc": "Syrniki z solonym karmelem"
+      },
+      "baby_dutch": {
+        "name": "Baby Dutch",
+        "price": "37 zł",
+        "desc": "Waniliowy mascarpone, orzechy pekan, syrop klonowy"
+      }
+    },
+    "evening.lunch_set": "Lunch Set — Zupa + Danie główne · 39 zł (pon.–pt.)",
+    "evening": {
+      "schnitzel_wiener": {
+        "name": "Schnitzel Wiener",
+        "price": "75 zł",
+        "desc": "Cielęcy sznycel z musztardowym purée ziemniaczanym"
+      },
+      "kimchitzel": {
+        "name": "Kimchitzel Pork",
+        "price": "59 zł",
+        "desc": "Wieprzowy sznycel, kimchi, smażony ryż"
+      },
+      "chicknitzel": {
+        "name": "Chicknitzel",
+        "price": "59 zł",
+        "desc": "Kurczak w stylu Cezar"
+      },
+      "schnitzbun": {
+        "name": "Schnitzbun",
+        "price": "59 zł",
+        "desc": "Chrupiąca kanapka z kurczakiem, cheddar i boczkiem"
+      },
+      "cauliflower_schnitzel": {
+        "name": "Cauliflower Schnitzel",
+        "price": "49 zł",
+        "desc": "Wegetariański sznycel ze szpinakowym beszamelem"
+      },
+      "soft_veal": {
+        "name": "Soft Veal & Capers",
+        "price": "65 zł"
+      },
+      "kopytka": {
+        "name": "Smażone Kopytka",
+        "price": "39 zł"
+      },
+      "eggplant_beans": {
+        "name": "Eggplant Butter Beans",
+        "price": "52 zł"
+      },
+      "cordon_bleu": {
+        "name": "Cordon Bleu",
+        "price": "59 zł"
+      },
+      "beef_shank": {
+        "name": "Beef Shank & Chimichurri",
+        "price": "63 zł"
+      },
+      "caesar_bowl": {
+        "name": "AVE Cezar Bowl",
+        "price": "55 zł"
+      },
+      "verde_bowl": {
+        "name": "AVE Verde Bowl",
+        "price": "49 zł"
+      },
+      "gulaszowa": {
+        "name": "Gulaszowa",
+        "price": "39 zł"
+      },
+      "rosol": {
+        "name": "Rosół na Ogonach Wołowych",
+        "price": "29 zł"
+      },
+      "tatar": {
+        "name": "Tatar Wołowy",
+        "price": "47 zł"
+      },
+      "kofty": {
+        "name": "Kofty Wołowe",
+        "price": "42 zł"
+      },
+      "zucchini_miso": {
+        "name": "Cukinia w Miso i Sezamie",
+        "price": "34 zł"
+      },
+      "padron": {
+        "name": "Grillowane Padróny",
+        "price": "36 zł"
+      },
+      "broccoli": {
+        "name": "Palone Mini Brokuły",
+        "price": "32 zł"
+      },
+      "shrimp_chorizo": {
+        "name": "Krewetki z Chorizo",
+        "price": "59 zł"
+      }
+    }
+  },
+  "gallery": {
+    "eyebrow": "Same dobre rzeczy",
+    "title": "Galeria smaków",
+    "lead": "Śniadania, sznyce i wieczorne talerze — rzeczy z menu.",
+    "photoDot": "Zdjęcie {{n}} z {{total}}",
+    "vibeBlueberry": "Danie w AVE",
+    "vibeBreakfast": "Śniadanie w AVE",
+    "vibeCloseup": "Talerz w AVE"
+  },
+  "galleryAlt": {
+    "croissant": "Maślany croissant z espresso",
+    "shakshuka": "Szakszuka na patelni",
+    "drink": "Warstwowy napój kawowy na zimno",
+    "figToast": "Tost śniadaniowy z figą",
+    "cake": "Kawałek ciasta na talerzu",
+    "strawberryCake": "Ciasto z truskawkami",
+    "bagel": "Bajgiel z nadzieniem i dodatkami",
+    "twoBeverages": "Dwa kolorowe napoje w szklankach"
+  },
+  "gallery.capCroissantTitle": "Croissant i espresso",
+  "gallery.capCroissantSub": "Poranki, które pachną masłem.",
+  "gallery.capShakshukaTitle": "Szakszuka",
+  "gallery.capShakshukaSub": "Ciepły talerz pełen aromatu.",
+  "gallery.capDrinkTitle": "Orzeźwiająca kawa",
+  "gallery.capDrinkSub": "Lód, syrop owocowy, espresso.",
+  "gallery.capFigToastTitle": "Tost z figą",
+  "gallery.capFigToastSub": "Słodko-słony poranek na chrupiącym pieczywie.",
+  "gallery.capCakeTitle": "Ciasto z menu",
+  "gallery.capCakeSub": "Deser, który dobrze kończy wizytę.",
+  "gallery.capStrawberryCakeTitle": "Ciasto truskawkowe",
+  "gallery.capStrawberryCakeSub": "Sezonowy akcent i lekka słodycz.",
+  "gallery.capBagelTitle": "Bajgiel śniadaniowy",
+  "gallery.capBagelSub": "Soczyste nadzienie i świeże dodatki.",
+  "gallery.capTwoBeveragesTitle": "Napoje z baru",
+  "gallery.capTwoBeveragesSub": "Kolorowe miksy — idealne na lato.",
+  "about": {
+    "eyebrow": "Nasze miejsce",
+    "title": "O nas",
+    "tagline": "breakfast · schnitzel · evening",
+    "altChef": "Szef kuchni w AVE",
+    "altVibes": "Atmosfera w AVE",
+    "altTeam": "Zespół AVE",
+    "photoDot": "Zdjęcie {{n}} z {{total}}"
+  },
+  "testimonials": {
+    "title": "Opinie",
+    "averageScore": "4,8",
+    "scoreSuffix": " na 5 gwiazdek",
+    "basedOn": "Na podstawie ",
+    "reviewCount": "setki opinii",
+    "fiveStarsAria": "Ocena 5 na 5 gwiazdek",
+    "carouselDots": "Wskaźniki opinii",
+    "carouselDot": "Opinia {{n}} z {{total}}",
+    "quote1": "Kimchitzel to coś, czego nie jadłam nigdzie indziej — wracam po więcej.",
+    "quote2": "Szakszuka z chorizo i śniadania all day — idealnie na leniwy weekend.",
+    "quote3": "Wnętrze z żółtymi akcentami i burgundem — pięknie i smacznie.",
+    "quote4": "Schnitzel Wiener jak w Wiedniu, ale z polskim twistem.",
+    "quote5": "Spokojne śniadanie przed pracą — Poached Comfort to mój must-have.",
+    "quote6": "Obsługa bez pośpiechu — jak u dobrych znajomych przy stole.",
+    "quote7": "Lunch set w tygodniu to strzał w dziesiątkę — zupa i danie za 39 zł.",
+    "quote8": "AVE to nasze miejsce na Jeżycach — od poranka do wieczora.",
+    "quote9": "Polecam syrniki i Baby Dutch — słodki finisz bez kompromisów."
+  },
+  "location": {
+    "eyebrow": "Odwiedź nas",
+    "title": "Lokalizacja",
+    "line1": "Kraszewskiego 17",
+    "line2": "60-501 Poznań, Polska",
+    "mapIframeTitle": "AVE w Mapach Google",
+    "mapLink": "Otwórz miejsce w Mapach Google"
+  },
+  "contact": {
+    "eyebrow": "Skontaktuj się",
+    "title": "Kontakt",
+    "phone": "Telefon",
+    "hours": "Godziny",
+    "dayMon": "Poniedziałek",
+    "dayTue": "Wtorek",
+    "dayWed": "Środa",
+    "dayThu": "Czwartek",
+    "dayFri": "Piątek",
+    "daySat": "Sobota",
+    "daySun": "Niedziela",
+    "hoursMon": "9:00–21:00",
+    "hoursTue": "9:00–21:00",
+    "hoursWed": "9:00–21:00",
+    "hoursThu": "9:00–21:00",
+    "hoursFri": "9:00–23:00",
+    "hoursSat": "9:00–23:00",
+    "hoursSun": "9:00–21:00",
+    "hoursWeekday": "Pn–Czw i Nd 9:00–21:00 · Pt–Sb 9:00–23:00",
+    "hoursSunday": "9:00–21:00",
+    "hoursHolidayNote": "W święta godziny mogą być inne."
+  },
+  "footer": {
+    "tagline": "Śniadania, sznyce i kolacja — Kraszewskiego 17, Poznań.",
+    "contactHeading": "Kontakt",
+    "hoursHeading": "Godziny",
+    "hoursText": "Pn–Czw i Nd 9:00–21:00 · Pt–Sb 9:00–23:00",
+    "followHeading": "Obserwuj"
+  }
+}

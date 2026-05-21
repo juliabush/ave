@@ -1,0 +1,337 @@
+{
+  "meta": {
+    "title": "AVE | Breakfast & Schnitzel",
+    "description": "AVE — breakfast, schnitzel and dinner. Kraszewskiego 17, Poznań."
+  },
+  "a11y": {
+    "skipLink": "Skip to content",
+    "logoHome": "AVE home",
+    "navPrimary": "Primary",
+    "navMobileLabel": "Menu",
+    "highlights": "Highlights",
+    "visitSection": "Visit us",
+    "galleryRegion": "AVE gallery",
+    "galleryPhotos": "Photos",
+    "foodGalleryScroller": "Scrollable food gallery",
+    "galleryDots": "Photo indicators",
+    "langSwitch": "Language"
+  },
+  "nav": {
+    "menu": "Menu",
+    "gallery": "Gallery",
+    "about": "About",
+    "testimonials": "Reviews",
+    "location": "Location",
+    "contact": "Contact",
+    "reserve": "Reserve"
+  },
+  "lang": {
+    "pl": "PL",
+    "en": "EN"
+  },
+  "hero": {
+    "headline": "breakfast, schnitzel, slow mornings",
+    "eyebrow": "breakfast · schnitzel · evening",
+    "subtitle": "Restaurant",
+    "lead": "breakfast · schnitzel · evening",
+    "ctaMenu": "See menu",
+    "ctaReserve": "Book a table",
+    "heroImageAlt": "AVE restaurant on Kraszewskiego in Poznań"
+  },
+  "intro": {
+    "title": "From breakfast to dinner",
+    "lead": "All-day breakfast, bold schnitzels and evening plates — honest food made with heart.",
+    "feature1": "Breakfast all day",
+    "feature2": "Classic and modern schnitzels",
+    "feature3": "Dinner and lunch set",
+    "script": "Come by for breakfast!",
+    "photoAlt": "Plate at AVE",
+    "locationTitle": "Kraszewskiego",
+    "mapCta": "View on map",
+    "sageTitle": "schnitzel with character",
+    "sageLead": "Wiener, kimchi, Caesar and veg — our schnitzels meet modern flavours.",
+    "sageCta": "About us"
+  },
+  "classics": {
+    "eyebrow": "On the plate",
+    "title": "On the plate",
+    "lead": "From morning plates to evening schnitzel — flavours worth coming back for.",
+    "cta": "Full menu",
+    "breakfastTitle": "Breakfast",
+    "breakfastDesc": "Eggs, toast and plates for a slow start to the day.",
+    "breakfastAlt": "Breakfast at AVE",
+    "cakeTitle": "Sweet",
+    "cakeDesc": "Syrniki, pancakes and desserts for a sweet finish.",
+    "cakeAlt": "Dessert at AVE",
+    "coffeeTitle": "Drinks",
+    "coffeeDesc": "Coffee, tea and something stronger with your plate.",
+    "coffeeAlt": "Drinks at AVE",
+    "specialtyTitle": "Schnitzels",
+    "specialtyDesc": "Wiener, kimchi, Caesar and veg — our signature.",
+    "specialtyAlt": "Schnitzel at AVE"
+  },
+  "highlight": {
+    "breakfastTitle": "Breakfast",
+    "breakfastBody": "Toast, eggs and savoury plates for a slow start — served daily until 2 p.m.",
+    "brunchTitle": "Brunch",
+    "brunchBody": "Warm dishes and seasonal flavours — perfect when you want to linger.",
+    "coffeeTitle": "Coffee",
+    "coffeeBody": "Espresso, pour-over and milk classics — roasted and brewed with balance."
+  },
+  "menu": {
+    "eyebrow": "Breakfast · schnitzel · evening",
+    "title": "Menu",
+    "lead": "From morning plates to evening schnitzel — all day at AVE.",
+    "catMorning": "Morning",
+    "catBreakfast": "Breakfast",
+    "catToasts": "Toasts",
+    "catSweet": "Sweet",
+    "catEvening": "Evening",
+    "catSchnitzels": "Schnitzels",
+    "catMainDishes": "Main Dishes",
+    "catSoups": "Soups",
+    "catStarters": "Starters",
+    "serviceNote": "",
+    "food": {
+      "poached_comfort": {
+        "name": "Poached Comfort",
+        "price": "37 PLN",
+        "desc": "Poached eggs, labneh, roasted peppers, sage brown butter, pomegranate, pine nuts"
+      },
+      "morning_sunnies": {
+        "name": "AVE Morning Sunnies",
+        "price": "37 PLN",
+        "desc": "Fried eggs, avocado, butter beans, grilled halloumi"
+      },
+      "shakshuka_chorizo": {
+        "name": "Shakshuka with Chorizo",
+        "price": "37 PLN",
+        "desc": "Eggplant, zucchini, poached eggs, coriander, bread"
+      },
+      "soft_scramble": {
+        "name": "Soft Scramble",
+        "price": "38 PLN",
+        "desc": "Creamy scrambled eggs with frankfurters on brioche"
+      },
+      "velvet_egg_bacon": {
+        "name": "Velvet Egg & Bacon",
+        "price": "39 PLN",
+        "desc": "Scrambled eggs, caramelized bacon, hoisin mayo"
+      },
+      "shrimp_scramble": {
+        "name": "Scrambled Eggs with Shrimp",
+        "price": "43 PLN",
+        "desc": "Scrambled eggs with shrimp, avocado, toast"
+      },
+      "spicy_scramble_toast": {
+        "name": "Spicy Scramble Toast",
+        "price": "39 PLN",
+        "desc": "Nduja sausage, ricotta, lemon honey"
+      },
+      "french_toast_fingers": {
+        "name": "French Toast Fingers",
+        "price": "35 PLN",
+        "desc": "Brioche, vanilla cream cheese, blackcurrant sauce"
+      },
+      "soft_cheese_pancakes": {
+        "name": "Soft Cheese Pancakes",
+        "price": "36 PLN",
+        "desc": "Syrniki with salted caramel"
+      },
+      "baby_dutch": {
+        "name": "Baby Dutch",
+        "price": "37 PLN",
+        "desc": "Vanilla mascarpone, pecans, maple syrup"
+      }
+    },
+    "evening.lunch_set": "Lunch Set — Soup + Main · 39 PLN (Mon–Fri)",
+    "evening": {
+      "schnitzel_wiener": {
+        "name": "Schnitzel Wiener",
+        "price": "75 PLN",
+        "desc": "Veal schnitzel with mustard potato purée"
+      },
+      "kimchitzel": {
+        "name": "Kimchitzel Pork",
+        "price": "59 PLN",
+        "desc": "Pork schnitzel, kimchi, fried rice"
+      },
+      "chicknitzel": {
+        "name": "Chicknitzel",
+        "price": "59 PLN",
+        "desc": "Chicken schnitzel Caesar-style"
+      },
+      "schnitzbun": {
+        "name": "Schnitzbun",
+        "price": "59 PLN",
+        "desc": "Crispy chicken sandwich with cheddar & bacon"
+      },
+      "cauliflower_schnitzel": {
+        "name": "Cauliflower Schnitzel",
+        "price": "49 PLN",
+        "desc": "Vegetarian schnitzel with spinach béchamel"
+      },
+      "soft_veal": {
+        "name": "Soft Veal & Capers",
+        "price": "65 PLN"
+      },
+      "kopytka": {
+        "name": "Smażone Kopytka",
+        "price": "39 PLN"
+      },
+      "eggplant_beans": {
+        "name": "Eggplant Butter Beans",
+        "price": "52 PLN"
+      },
+      "cordon_bleu": {
+        "name": "Cordon Bleu",
+        "price": "59 PLN"
+      },
+      "beef_shank": {
+        "name": "Beef Shank & Chimichurri",
+        "price": "63 PLN"
+      },
+      "caesar_bowl": {
+        "name": "AVE Cezar Bowl",
+        "price": "55 PLN"
+      },
+      "verde_bowl": {
+        "name": "AVE Verde Bowl",
+        "price": "49 PLN"
+      },
+      "gulaszowa": {
+        "name": "Gulaszowa",
+        "price": "39 PLN"
+      },
+      "rosol": {
+        "name": "Rosół na Ogonach Wołowych",
+        "price": "29 PLN"
+      },
+      "tatar": {
+        "name": "Tatar Wołowy",
+        "price": "47 PLN"
+      },
+      "kofty": {
+        "name": "Kofty Wołowe",
+        "price": "42 PLN"
+      },
+      "zucchini_miso": {
+        "name": "Cukinia w Miso i Sezamie",
+        "price": "34 PLN"
+      },
+      "padron": {
+        "name": "Grillowane Padróny",
+        "price": "36 PLN"
+      },
+      "broccoli": {
+        "name": "Palone Mini Brokuły",
+        "price": "32 PLN"
+      },
+      "shrimp_chorizo": {
+        "name": "Krewetki z Chorizo",
+        "price": "59 PLN"
+      }
+    }
+  },
+  "gallery": {
+    "eyebrow": "Good things only",
+    "title": "Food gallery",
+    "lead": "Breakfast, schnitzels and evening plates — straight from the menu.",
+    "photoDot": "Photo {{n}} of {{total}}",
+    "vibeBlueberry": "Dish at AVE",
+    "vibeBreakfast": "Breakfast at AVE",
+    "vibeCloseup": "Plate at AVE"
+  },
+  "galleryAlt": {
+    "croissant": "Buttery croissant with espresso",
+    "shakshuka": "Shakshuka in a pan",
+    "drink": "Layered iced coffee drink",
+    "figToast": "Breakfast toast topped with fig",
+    "cake": "Slice of cake on a plate",
+    "strawberryCake": "Strawberry cake",
+    "bagel": "Bagel sandwich with fillings and toppings",
+    "twoBeverages": "Two colourful drinks in glasses"
+  },
+  "gallery.capCroissantTitle": "Croissant & espresso",
+  "gallery.capCroissantSub": "Mornings that smell like butter.",
+  "gallery.capShakshukaTitle": "Shakshuka",
+  "gallery.capShakshukaSub": "A warm plate full of aroma.",
+  "gallery.capDrinkTitle": "Cool coffee serve",
+  "gallery.capDrinkSub": "Ice, fruit syrup, espresso.",
+  "gallery.capFigToastTitle": "Fig toast",
+  "gallery.capFigToastSub": "Sweet-savoury morning on crisp bread.",
+  "gallery.capCakeTitle": "Cake from the counter",
+  "gallery.capCakeSub": "A sweet finish to your visit.",
+  "gallery.capStrawberryCakeTitle": "Strawberry cake",
+  "gallery.capStrawberryCakeSub": "Seasonal berries, light sweetness.",
+  "gallery.capBagelTitle": "Breakfast bagel",
+  "gallery.capBagelSub": "Hearty filling with fresh toppings.",
+  "gallery.capTwoBeveragesTitle": "Bar drinks",
+  "gallery.capTwoBeveragesSub": "Bright mixes — perfect for warm days.",
+  "about": {
+    "eyebrow": "Our place",
+    "title": "About us",
+    "tagline": "breakfast · schnitzel · evening",
+    "altChef": "Head chef at AVE",
+    "altVibes": "Atmosphere at AVE",
+    "altTeam": "AVE team",
+    "photoDot": "Photo {{n}} of {{total}}"
+  },
+  "testimonials": {
+    "title": "Reviews",
+    "averageScore": "4.8",
+    "scoreSuffix": " out of 5 stars",
+    "basedOn": "Based on ",
+    "reviewCount": "hundreds of reviews",
+    "fiveStarsAria": "Rated 5 out of 5 stars",
+    "carouselDots": "Review indicators",
+    "carouselDot": "Review {{n}} of {{total}}",
+    "quote1": "The Kimchitzel is unlike anything I've had elsewhere — I'm coming back.",
+    "quote2": "Shakshuka with chorizo and all-day breakfast — perfect for a lazy weekend.",
+    "quote3": "Yellow accents and burgundy walls — beautiful and delicious.",
+    "quote4": "Schnitzel Wiener like Vienna, but with a Polish twist.",
+    "quote5": "A calm breakfast before work — Poached Comfort is my must-have.",
+    "quote6": "Unhurried service — like dining with good friends.",
+    "quote7": "The weekday lunch set is a steal — soup and main for 39 PLN.",
+    "quote8": "AVE is our spot in Jeżyce — from morning to evening.",
+    "quote9": "Highly recommend the syrniki and Baby Dutch — sweet finish done right."
+  },
+  "location": {
+    "eyebrow": "Visit",
+    "title": "Location",
+    "line1": "Kraszewskiego 17",
+    "line2": "60-501 Poznań, Poland",
+    "mapIframeTitle": "AVE on Google Maps",
+    "mapLink": "Open this place in Google Maps"
+  },
+  "contact": {
+    "eyebrow": "Say hello",
+    "title": "Contact",
+    "phone": "Phone",
+    "hours": "Hours",
+    "dayMon": "Monday",
+    "dayTue": "Tuesday",
+    "dayWed": "Wednesday",
+    "dayThu": "Thursday",
+    "dayFri": "Friday",
+    "daySat": "Saturday",
+    "daySun": "Sunday",
+    "hoursMon": "9 am–9 pm",
+    "hoursTue": "9 am–9 pm",
+    "hoursWed": "9 am–9 pm",
+    "hoursThu": "9 am–9 pm",
+    "hoursFri": "9 am–11 pm",
+    "hoursSat": "9 am–11 pm",
+    "hoursSun": "9 am–9 pm",
+    "hoursWeekday": "Mon–Thu & Sun 9 am–9 pm · Fri–Sat 9 am–11 pm",
+    "hoursSunday": "9 am–9 pm",
+    "hoursHolidayNote": "Hours might differ during holidays."
+  },
+  "footer": {
+    "tagline": "Breakfast, schnitzel and dinner — Kraszewskiego 17, Poznań.",
+    "contactHeading": "Contact",
+    "hoursHeading": "Hours",
+    "hoursText": "Mon–Thu & Sun 9 am–9 pm · Fri–Sat 9 am–11 pm",
+    "followHeading": "Follow"
+  }
+}
